@@ -1,0 +1,149 @@
+{
+  "cells": [
+    {
+      "index": 0,
+      "type": "markdown",
+      "execution_count": null,
+      "errors": [],
+      "text": [],
+      "mime": []
+    },
+    {
+      "index": 1,
+      "type": "code",
+      "execution_count": 1,
+      "errors": [],
+      "text": [
+        "/root/dev/lsdb/.venv/lib/python3.12/site-packages/tqdm/auto.py:21: TqdmWarning: IProgress not found. Please update jupyter and ipywidgets. See https://ipywidgets.readthedocs.io/en/stable/user_install.html\n  from .autonotebook import tqdm as notebook_tqdm\n",
+        "Python: 3.12.16 | IPython: 9.19.1 | LSDB: 0.12.1.dev32+g39084aeff.d20261208\n"
+      ],
+      "mime": []
+    },
+    {
+      "index": 2,
+      "type": "markdown",
+      "execution_count": null,
+      "errors": [],
+      "text": [],
+      "mime": []
+    },
+    {
+      "index": 3,
+      "type": "code",
+      "execution_count": 2,
+      "errors": [],
+      "text": [
+        "PASS: default display executed no Dask tasks and did not call compute, head, or statistics.\n"
+      ],
+      "mime": [
+        [
+          "text/plain",
+          "text/html"
+        ]
+      ]
+    },
+    {
+      "index": 4,
+      "type": "markdown",
+      "execution_count": null,
+      "errors": [],
+      "text": [],
+      "mime": []
+    },
+    {
+      "index": 5,
+      "type": "code",
+      "execution_count": 3,
+      "errors": [],
+      "text": [
+        "PASS: statistics display executed no Dask tasks.\n"
+      ],
+      "mime": [
+        [
+          "text/plain",
+          "text/html"
+        ]
+      ]
+    },
+    {
+      "index": 6,
+      "type": "markdown",
+      "execution_count": null,
+      "errors": [],
+      "text": [],
+      "mime": []
+    },
+    {
+      "index": 7,
+      "type": "code",
+      "execution_count": 4,
+      "errors": [],
+      "text": [],
+      "mime": [
+        [
+          "text/plain",
+          "text/html"
+        ]
+      ]
+    },
+    {
+      "index": 8,
+      "type": "markdown",
+      "execution_count": null,
+      "errors": [],
+      "text": [],
+      "mime": []
+    },
+    {
+      "index": 9,
+      "type": "code",
+      "execution_count": 5,
+      "errors": [],
+      "text": [],
+      "mime": [
+        [
+          "text/plain",
+          "text/html"
+        ],
+        [
+          "text/plain",
+          "text/html"
+        ]
+      ]
+    },
+    {
+      "index": 10,
+      "type": "markdown",
+      "execution_count": null,
+      "errors": [],
+      "text": [],
+      "mime": []
+    },
+    {
+      "index": 11,
+      "type": "code",
+      "execution_count": 6,
+      "errors": [],
+      "text": [
+        "Building task graph...\nComputing Catalog: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1/1 [00:00<00:00, 18.25it/s]\n",
+        "PASS: explicit head(3) returned three source records.\n"
+      ],
+      "mime": [
+        [
+          "text/plain",
+          "text/html"
+        ]
+      ]
+    },
+    {
+      "index": 12,
+      "type": "code",
+      "execution_count": 7,
+      "errors": [],
+      "text": [
+        "VERIFICATION PASSED\ndefault_display_lazy: True\nstatistics_display_lazy: True\nvotable_metadata: True\nempty_catalog: True\nzero_columns: True\nhead_reads_three_records: True\n"
+      ],
+      "mime": []
+    }
+  ]
+}
