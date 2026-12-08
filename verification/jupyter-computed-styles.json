@@ -1,0 +1,38 @@
+{
+  "rowBackground": "rgba(0, 0, 0, 0)",
+  "linkColor": "rgb(212, 212, 212)",
+  "codeBackground": "rgba(0, 0, 0, 0)",
+  "commands": [
+    {
+      "color": "rgb(237, 237, 237)",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "color": "rgb(237, 237, 237)",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "color": "rgb(237, 237, 237)",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "color": "rgb(237, 237, 237)",
+      "background": "rgba(0, 0, 0, 0)"
+    }
+  ],
+  "badText": [],
+  "facts": [
+    {
+      "labelEnd": 516.390625,
+      "valueStart": 523.390625
+    },
+    {
+      "labelEnd": 668.09375,
+      "valueStart": 675.09375
+    },
+    {
+      "labelEnd": 804.203125,
+      "valueStart": 811.203125
+    }
+  ]
+}
